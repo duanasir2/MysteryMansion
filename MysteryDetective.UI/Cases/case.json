@@ -1,0 +1,222 @@
+﻿{
+  "caseId": "CASE001",
+  "title": "The Mystery of the Missing Diamond",
+  "description": "A valuable diamond has disappeared from the mansion. Investigate the rooms, collect clues and identify the responsible suspect.",
+  "suspects": [
+    {
+      "id": "S01",
+      "name": "Mr. Butler",
+      "description": "The mansion's head butler. He has access to most rooms.",
+      "role": "Head Butler",
+      "interrogation": [
+        "I have served the Ashbourne family for twenty-two years, Detective. Nothing like this has ever happened under my watch.",
+        "From nine o'clock I was in the kitchen preparing his Lordship's late tea. At half past nine I went to clear the dining table.",
+        "The spare keys hang on a hook beside the pantry door. Anyone passing through the kitchen could have seen them.",
+        "While I was clearing the plates I heard footsteps upstairs. Light ones. Not a gentleman's stride, I would say."
+      ],
+      "evidenceResponses": {
+        "C03": "That is the study safe key from my pantry hook! The hook was empty when I looked at a quarter past nine. And that perfume on the ribbon, lavender. I wear no perfume, Detective.",
+        "C01": "Broken glass at the entrance? I locked that door myself at nine. If it was forced from outside, I heard nothing, and I hear everything in this house."
+      },
+      "schedule": [
+        {
+          "roomId": "R03",
+          "startTime": "21:00",
+          "endTime": "21:30"
+        },
+        {
+          "roomId": "R05",
+          "startTime": "21:30",
+          "endTime": "22:00"
+        }
+      ],
+      "questions": [
+        "Mr. Butler, how long have you worked here?",
+        "Where were you this evening?",
+        "Who can reach the spare keys?",
+        "Did you notice anything unusual?"
+      ]
+    },
+    {
+      "id": "S02",
+      "name": "Lady Victoria",
+      "description": "A mansion guest who was near the dining room.",
+      "role": "Dinner Guest",
+      "interrogation": [
+        "Must we do this? I am a guest in this house, Detective, not a common thief.",
+        "I stayed at the dining table until about twenty past nine, then moved to the living room to sit by the fire.",
+        "Professor Henry joined me there a little later and talked about gemstones until the alarm was raised.",
+        "If you want someone who resents Lord Ashbourne, look at his own family. I only came for dinner."
+      ],
+      "evidenceResponses": {
+        "C02": "You read my letter? Yes, I owe money. A great deal of it. I burned that letter at eight o'clock because it is humiliating, not because I am a thief.",
+        "C03": "Lavender? What a dreadful scent. I wear nothing but French rose, Detective. Ask anyone at this table."
+      },
+      "schedule": [
+        {
+          "roomId": "R05",
+          "startTime": "20:30",
+          "endTime": "21:20"
+        },
+        {
+          "roomId": "R02",
+          "startTime": "21:20",
+          "endTime": "22:00"
+        }
+      ],
+      "questions": [
+        "Lady Victoria, may I ask you a few questions?",
+        "Where were you when the diamond vanished?",
+        "Was anyone with you?",
+        "Who would want the diamond?"
+      ]
+    },
+    {
+      "id": "S03",
+      "name": "Professor Henry",
+      "description": "A researcher who was seen near the library.",
+      "role": "Visiting Gemologist",
+      "interrogation": [
+        "The Ashbourne Star is a remarkable stone. Forty carats, blue-white, flawless. I was invited to catalogue it.",
+        "I spent the evening in the library with the family's estate ledgers until about twenty-five to ten.",
+        "Then I joined Lady Victoria in the living room. She will confirm it, although she will also tell you I talked too much.",
+        "The library door to the study stayed closed. When I am reading, Detective, I hear nothing at all."
+      ],
+      "evidenceResponses": {
+        "C05": "My appraisal receipt? Of course I had the stone valued, that is my profession. A thief does not leave his own name on a receipt.",
+        "C04": "That photograph was tucked inside the 1998 estate ledger. I noticed the inscription on the back but thought it was family business."
+      },
+      "schedule": [
+        {
+          "roomId": "R04",
+          "startTime": "20:45",
+          "endTime": "21:35"
+        },
+        {
+          "roomId": "R02",
+          "startTime": "21:35",
+          "endTime": "22:00"
+        }
+      ],
+      "questions": [
+        "Professor, tell me about the diamond.",
+        "Where did you spend the evening?",
+        "Can anyone confirm that?",
+        "Did you hear anything from the study?"
+      ]
+    },
+    {
+      "id": "S04",
+      "name": "Miss Clara",
+      "description": "A family member who knows the mansion very well.",
+      "role": "Lord Ashbourne's Niece",
+      "interrogation": [
+        "Uncle Edmund's diamond has gone? How dreadful. I have known that stone since I was a little girl.",
+        "I had a headache, so I lay down in the master bedroom suite from nine o'clock. I didn't leave until I heard the shouting.",
+        "No, nobody came by. I wanted to be left alone.",
+        "If you ask me, look at the guests. People who need money behave strangely."
+      ],
+      "evidenceResponses": {
+        "C04": "Where did you find that? Grandfather promised the Star to me when I was nine years old. Uncle Edmund simply forgot.",
+        "C06": "That is not my note. Anyone can find writing paper in this house.",
+        "C03": "Lavender? Half the women in England wear lavender, Detective."
+      },
+      "schedule": [
+        {
+          "roomId": "R07",
+          "startTime": "21:00",
+          "endTime": "22:00"
+        }
+      ],
+      "questions": [
+        "Miss Clara, have you heard what happened?",
+        "Where were you this evening?",
+        "Did anyone see you there?",
+        "Who do you suspect?"
+      ]
+    }
+  ],
+  "clues": [
+    {
+      "id": "C01",
+      "name": "Broken Glass",
+      "description": "Small pieces of glass were found near the entrance.",
+      "foundAt": "R01",
+      "importance": 55,
+      "pointsTo": [],
+      "detail": "The shards lie on the OUTSIDE step. The pane was broken from inside the house, so the break-in was staged. The thief was already inside the mansion."
+    },
+    {
+      "id": "C02",
+      "name": "Burnt Letter",
+      "description": "A partially burnt letter was discovered in the fireplace area.",
+      "foundAt": "R02",
+      "importance": 35,
+      "pointsTo": [
+        "S02"
+      ],
+      "detail": "Readable fragments: '...the debt of four thousand pounds must be settled by Friday... no further extensions, Lady V.' A motive for Lady Victoria, but the ash is cold. It was burned well before the theft."
+    },
+    {
+      "id": "C03",
+      "name": "Silver Key",
+      "description": "A silver key was found inside the kitchen.",
+      "foundAt": "R03",
+      "importance": 85,
+      "pointsTo": [
+        "S01",
+        "S04"
+      ],
+      "detail": "This is the spare key to the study safe, normally kept on the butler's pantry hook. Its silk ribbon carries a strong lavender perfume. Someone used it and quietly returned it to the kitchen."
+    },
+    {
+      "id": "C04",
+      "name": "Old Photograph",
+      "description": "An old photograph was discovered between library books.",
+      "foundAt": "R04",
+      "importance": 75,
+      "pointsTo": [
+        "S03",
+        "S04"
+      ],
+      "detail": "A faded photograph of a young girl beside the late Lord Ashbourne, who is holding the diamond. On the back, in neat handwriting: 'The Star is promised to my Clara. 1998.' Someone hid it inside an estate ledger."
+    },
+    {
+      "id": "C05",
+      "name": "Unusual Receipt",
+      "description": "A receipt was found near the dining table.",
+      "foundAt": "R05",
+      "importance": 45,
+      "pointsTo": [
+        "S03"
+      ],
+      "detail": "A London gem dealer's receipt for the 'appraisal of one blue-white diamond, approx. 40 carats', made out to Prof. H. and dated two days ago. A motive, or simply his job?"
+    },
+    {
+      "id": "C06",
+      "name": "Hidden Note",
+      "description": "A hidden note was discovered inside the study.",
+      "foundAt": "R06",
+      "importance": 90,
+      "pointsTo": [
+        "S04"
+      ],
+      "detail": "Folded inside a drawer: '9:20, study clear. Key on the pantry hook. Out through the bedroom passage. Front door glass afterwards.' The paper is the family's private stationery, kept only in the master bedroom suite."
+    }
+  ],
+  "startingRoomId": "R01",
+  "crimeWindow": {
+    "roomId": "R06",
+    "startTime": "21:15",
+    "endTime": "21:45"
+  },
+  "culpritId": "S04",
+  "requiredEvidence": [
+    "C03",
+    "C04",
+    "C06"
+  ],
+  "minCluesForAccusation": 4,
+  "requireAllInterrogations": true,
+  "solution": "Miss Clara stole the Ashbourne Star. Her grandfather had promised her the diamond (Old Photograph), and she never forgave her uncle for keeping it. While everyone was busy after dinner, she took the spare safe key from the butler's pantry hook (Silver Key, still smelling of her lavender perfume), followed her own written plan (Hidden Note, on paper kept only in the master bedroom suite) and slipped into the Study at about 21:20 through the passage from the Master Bedroom. Afterwards she returned the key to the kitchen and broke the entrance glass from inside to fake a burglary (Broken Glass). Her 'headache' alibi had no witness, and the Master Bedroom is only one door from the Study. Lady Victoria's debts and Professor Henry's appraisal were real, but they were motives without the key, the plan or the passage."
+}

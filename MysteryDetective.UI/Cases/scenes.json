@@ -1,0 +1,446 @@
+{
+  "referenceWidth": 640,
+  "referenceHeight": 360,
+  "rooms": [
+    {
+      "roomId": "R01",
+      "floorY": 332,
+      "hotspots": [
+        {
+          "id": "R01-door",
+          "name": "Front door",
+          "x": 262,
+          "y": 78,
+          "width": 116,
+          "height": 192,
+          "standX": 300,
+          "text": "The little window above the front door is broken. Shards of glass glitter on the step.",
+          "clueId": "C01"
+        },
+        {
+          "id": "R01-chandelier",
+          "name": "Chandelier",
+          "x": 270,
+          "y": 10,
+          "width": 100,
+          "height": 45,
+          "standX": 320,
+          "text": "The crystal drops tinkle in the draught from the broken window."
+        },
+        {
+          "id": "R01-lamp",
+          "name": "Wall lamp",
+          "x": 208,
+          "y": 122,
+          "width": 44,
+          "height": 50,
+          "standX": 230,
+          "text": "A brass wall lamp, still warm. It has been burning all evening."
+        },
+        {
+          "id": "R01-stairs",
+          "name": "Grand staircase",
+          "x": 470,
+          "y": 140,
+          "width": 165,
+          "height": 128,
+          "standX": 520,
+          "text": "The staircase leads up to the bedrooms. Small damp footprints lead up the steps, not down."
+        }
+      ]
+    },
+    {
+      "roomId": "R02",
+      "floorY": 328,
+      "hotspots": [
+        {
+          "id": "R02-fireplace",
+          "name": "Fireplace",
+          "x": 215,
+          "y": 110,
+          "width": 210,
+          "height": 168,
+          "standX": 330,
+          "text": "Among the ashes there is a letter that did not burn completely.",
+          "clueId": "C02"
+        },
+        {
+          "id": "R02-painting",
+          "name": "Painting",
+          "x": 262,
+          "y": 36,
+          "width": 116,
+          "height": 70,
+          "standX": 320,
+          "text": "A misty landscape. Behind the frame there is only wallpaper."
+        },
+        {
+          "id": "R02-chair-left",
+          "name": "Armchair",
+          "x": 62,
+          "y": 165,
+          "width": 106,
+          "height": 130,
+          "standX": 175,
+          "text": "The cushion is still warm, and a faint scent of rose perfume lingers."
+        },
+        {
+          "id": "R02-chair-right",
+          "name": "Armchair",
+          "x": 470,
+          "y": 165,
+          "width": 106,
+          "height": 130,
+          "standX": 450,
+          "text": "A book about famous gemstones lies open on the seat. Someone underlined 'blue diamonds'."
+        },
+        {
+          "id": "R02-window",
+          "name": "Window",
+          "x": 38,
+          "y": 38,
+          "width": 64,
+          "height": 114,
+          "standX": 100,
+          "text": "Rain hammers the glass. The latch is locked from the inside."
+        }
+      ]
+    },
+    {
+      "roomId": "R03",
+      "floorY": 328,
+      "hotspots": [
+        {
+          "id": "R03-pantry",
+          "name": "Pantry door",
+          "x": 498,
+          "y": 95,
+          "width": 122,
+          "height": 175,
+          "standX": 500,
+          "text": "On the hook beside the pantry door hangs a small silver key on a silk ribbon.",
+          "clueId": "C03"
+        },
+        {
+          "id": "R03-stove",
+          "name": "Kitchen range",
+          "x": 55,
+          "y": 58,
+          "width": 180,
+          "height": 207,
+          "standX": 160,
+          "text": "The range is still warm. A teapot is ready for his Lordship's late tea."
+        },
+        {
+          "id": "R03-pans",
+          "name": "Copper pans",
+          "x": 250,
+          "y": 60,
+          "width": 220,
+          "height": 62,
+          "standX": 340,
+          "text": "Polished copper pans. Mr. Butler runs a tidy kitchen."
+        },
+        {
+          "id": "R03-table",
+          "name": "Kitchen table",
+          "x": 268,
+          "y": 178,
+          "width": 235,
+          "height": 46,
+          "standX": 360,
+          "text": "Half a lemon cake and two clean cups. Nobody ate here tonight."
+        },
+        {
+          "id": "R03-window",
+          "name": "Window",
+          "x": 236,
+          "y": 118,
+          "width": 40,
+          "height": 66,
+          "standX": 256,
+          "text": "The garden is dark. There are no footprints in the mud below the window."
+        }
+      ]
+    },
+    {
+      "roomId": "R04",
+      "floorY": 336,
+      "hotspots": [
+        {
+          "id": "R04-desk",
+          "name": "Reading desk",
+          "x": 245,
+          "y": 190,
+          "width": 150,
+          "height": 52,
+          "standX": 320,
+          "text": "Something is tucked between the pages of an old ledger on the desk: a photograph.",
+          "clueId": "C04"
+        },
+        {
+          "id": "R04-shelf-left",
+          "name": "Bookshelves",
+          "x": 0,
+          "y": 18,
+          "width": 160,
+          "height": 262,
+          "standX": 90,
+          "text": "Estate ledgers from 1980 to today. The one for 1998 is not on the shelf."
+        },
+        {
+          "id": "R04-ladder",
+          "name": "Library ladder",
+          "x": 165,
+          "y": 28,
+          "width": 75,
+          "height": 252,
+          "standX": 200,
+          "text": "The ladder has been moved recently to reach the top shelf."
+        },
+        {
+          "id": "R04-door",
+          "name": "Study door",
+          "x": 280,
+          "y": 104,
+          "width": 80,
+          "height": 84,
+          "standX": 320,
+          "text": "The door to the study. It is closed, and the old lock is stiff."
+        },
+        {
+          "id": "R04-shelf-right",
+          "name": "Bookshelves",
+          "x": 410,
+          "y": 18,
+          "width": 230,
+          "height": 262,
+          "standX": 430,
+          "text": "Books on geology and gemstones. Several are missing; Professor Henry has borrowed them."
+        }
+      ]
+    },
+    {
+      "roomId": "R05",
+      "floorY": 346,
+      "hotspots": [
+        {
+          "id": "R05-table",
+          "name": "Dining table",
+          "x": 95,
+          "y": 200,
+          "width": 450,
+          "height": 126,
+          "standX": 320,
+          "text": "Under a napkin near the edge of the table there is a folded receipt.",
+          "clueId": "C05"
+        },
+        {
+          "id": "R05-chandelier",
+          "name": "Chandelier",
+          "x": 230,
+          "y": 18,
+          "width": 180,
+          "height": 62,
+          "standX": 320,
+          "text": "The candles burned down about an hour ago."
+        },
+        {
+          "id": "R05-window-left",
+          "name": "Window",
+          "x": 88,
+          "y": 38,
+          "width": 74,
+          "height": 124,
+          "standX": 125,
+          "text": "Lightning flashes outside. The window is firmly shut."
+        },
+        {
+          "id": "R05-window-right",
+          "name": "Window",
+          "x": 478,
+          "y": 38,
+          "width": 74,
+          "height": 124,
+          "standX": 515,
+          "text": "Raindrops race down the glass. Nothing outside but darkness."
+        }
+      ]
+    },
+    {
+      "roomId": "R06",
+      "floorY": 338,
+      "hotspots": [
+        {
+          "id": "R06-drawer",
+          "name": "Desk drawer",
+          "x": 318,
+          "y": 236,
+          "width": 90,
+          "height": 72,
+          "standX": 360,
+          "text": "One desk drawer is slightly open. Inside there is a folded note.",
+          "clueId": "C06"
+        },
+        {
+          "id": "R06-safe",
+          "name": "Wall safe",
+          "x": 435,
+          "y": 82,
+          "width": 142,
+          "height": 116,
+          "standX": 500,
+          "text": "The safe stands open, and only an empty velvet cushion remains. It was opened with a key, not forced."
+        },
+        {
+          "id": "R06-desk",
+          "name": "Desk papers",
+          "x": 150,
+          "y": 168,
+          "width": 150,
+          "height": 52,
+          "standX": 220,
+          "text": "Insurance papers for the diamond. Nothing else is missing."
+        },
+        {
+          "id": "R06-window",
+          "name": "Window",
+          "x": 268,
+          "y": 28,
+          "width": 104,
+          "height": 150,
+          "standX": 320,
+          "text": "The window is locked. Nobody came in from the garden."
+        },
+        {
+          "id": "R06-passage",
+          "name": "Passage door",
+          "x": 28,
+          "y": 100,
+          "width": 74,
+          "height": 172,
+          "standX": 80,
+          "text": "A narrow passage door. It leads straight to the master bedroom."
+        }
+      ]
+    },
+    {
+      "roomId": "R07",
+      "floorY": 338,
+      "hotspots": [
+        {
+          "id": "R07-vanity",
+          "name": "Vanity table",
+          "x": 25,
+          "y": 118,
+          "width": 92,
+          "height": 160,
+          "standX": 80,
+          "text": "A bottle of lavender perfume stands beside the mirror."
+        },
+        {
+          "id": "R07-bed",
+          "name": "Four-poster bed",
+          "x": 135,
+          "y": 85,
+          "width": 240,
+          "height": 205,
+          "standX": 255,
+          "text": "The bed is neatly made. Nobody has been lying down here tonight."
+        },
+        {
+          "id": "R07-door",
+          "name": "Passage door",
+          "x": 406,
+          "y": 106,
+          "width": 58,
+          "height": 168,
+          "standX": 435,
+          "text": "The door to the study passage. It is unlocked."
+        },
+        {
+          "id": "R07-window",
+          "name": "Window",
+          "x": 468,
+          "y": 36,
+          "width": 96,
+          "height": 168,
+          "standX": 515,
+          "text": "Rain. From here you can see the glass roof of the conservatory."
+        }
+      ]
+    },
+    {
+      "roomId": "R08",
+      "floorY": 338,
+      "hotspots": [
+        {
+          "id": "R08-palm",
+          "name": "Palm tree",
+          "x": 40,
+          "y": 60,
+          "width": 140,
+          "height": 200,
+          "standX": 120,
+          "text": "Tall palms in heavy pots. The soil has not been disturbed."
+        },
+        {
+          "id": "R08-lantern",
+          "name": "Lantern",
+          "x": 230,
+          "y": 200,
+          "width": 40,
+          "height": 95,
+          "standX": 250,
+          "text": "The lantern was lit recently, but nobody is here now."
+        },
+        {
+          "id": "R08-bench",
+          "name": "Iron bench",
+          "x": 345,
+          "y": 262,
+          "width": 130,
+          "height": 62,
+          "standX": 410,
+          "text": "A wrought iron bench, wet from a leaking pane above."
+        },
+        {
+          "id": "R08-glass",
+          "name": "Glass wall",
+          "x": 480,
+          "y": 20,
+          "width": 160,
+          "height": 180,
+          "standX": 540,
+          "text": "Rain and lightning. Only the dark garden lies beyond the glass."
+        }
+      ]
+    }
+  ],
+  "suspects": [
+    {
+      "suspectId": "S01",
+      "roomId": "R03",
+      "x": 440,
+      "facingLeft": true
+    },
+    {
+      "suspectId": "S02",
+      "roomId": "R02",
+      "x": 548,
+      "facingLeft": true
+    },
+    {
+      "suspectId": "S03",
+      "roomId": "R04",
+      "x": 488,
+      "facingLeft": true
+    },
+    {
+      "suspectId": "S04",
+      "roomId": "R07",
+      "x": 560,
+      "facingLeft": true
+    }
+  ]
+}
